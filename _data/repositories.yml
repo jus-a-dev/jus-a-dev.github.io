@@ -4,10 +4,11 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - jus-a-dev/LeetCode
-  - jus-a-dev/Paper2Code
-  - jus-a-dev/rag-docqa-endee
-  - jus-a-dev/SQL_Chess
-  - jus-a-dev/music-reactive-matrix
   - jus-a-dev/aicli
+  - jus-a-dev/GPU-Cloud
+  - jus-a-dev/rag-retrieval-reranker-explorer
+  - jus-a-dev/Simple_RAG
+  - jus-a-dev/slack-research-agent
+  - jus-a-dev/kaggle-competition-create-skill
   - jus-a-dev/jupyter-gpu-image
+  - jus-a-dev/LeetCode

@@ -1,14 +1,7 @@
 cv:
   name: Dev Nirwal
-  label: AI/ML Researcher & Engineer
   email: devnirwal16@gmail.com
-  location: Pune, India
-  image: ""
-  summary: >
-    AI/ML researcher and software engineer specializing in hypergraph-based learning,
-    LLM pipelines, and scalable AI systems. Published 4 papers at ICPR 2024,
-    CODS-COMAD 2024, and ICMLDE 2025. MSc CS (Rank 2/22) on a fully-funded
-    merit scholarship.
+  location: Sonipat, India
 
   social_networks:
     - network: GitHub
@@ -25,9 +18,8 @@ cv:
         url: https://sau.ac.in
         area: Computer Science
         studyType: Master of Science
-        start_date: 2022-07
-        end_date: 2024-06
-        score: "8.02/9"
+        start_date: "2022-07"
+        end_date: "2024-06"
         highlights:
           - "Rank 2 out of 22"
           - "Fully funded merit-based scholarship"
@@ -38,42 +30,43 @@ cv:
         url: https://deshbandhucollege.ac.in
         area: Computer Science
         studyType: Bachelor of Science
-        start_date: 2019-07
-        end_date: 2022-05
+        start_date: "2019-07"
+        end_date: "2022-05"
         score: "9/10"
         highlights:
           - "Annual Day 2021 Award recipient"
 
     Experience:
+      - company: Newton School
+        position: Data Scientist
+        location: Sonipat, India
+        start_date: "2025-05"
+        end_date: present
+        summary: Building LLM evaluators and GPU infrastructure for the learning platform, and teaching ML and LLMs.
+        highlights:
+          - Built LLM evaluators for resume screening, project grading and hackathon judging on a platform serving 3,000+ students
+          - Built a self-hosted GPU-as-a-Service platform on Kubernetes that provisions fractional-GPU JupyterLab environments
+          - Developed agentic AI-based evaluation pipelines for interviews and OCR projects
+          - Conducted workshops on Linux From Scratch, Machine Learning, and LLMs
+          - Mentored 60+ students for GSoC, SIH, and open-source contributions
+          - Co-founded on-campus Cybersecurity and AI clubs
+
       - company: ADYPU (Ajeenkya DY Patil University)
         position: Faculty Member
         location: Pune, India
-        start_date: 2025-07
-        end_date: 2026-05
+        start_date: "2025-07"
+        end_date: "2026-05"
         summary: Delivered two 6-month engineering courses and conducted an academic audit for the School of Design.
         highlights:
           - "Advanced Data Structures (Jul-Dec 2025): taught 2nd year engineering students time/space complexity, binary trees, binary search trees, dynamic programming, greedy algorithms, and graphs"
           - "Introduction to Generative AI (Jan-May 2026): taught 2nd year engineering students from linear/logistic regression through neural networks, CNNs, RNNs, NLP fundamentals, transformers, and agentic AI (LangGraph, LangChain, n8n)"
           - Conducted an academic/quality audit for the School of Design as part of academic responsibilities
 
-      - company: Newton School
-        position: SDE + Instructor (DSA & Machine Learning)
-        location: Pune, India
-        start_date: 2025-05
-        end_date: present
-        summary: Building AI-powered educational platform and delivering ML/LLM instruction.
-        highlights:
-          - Built and enhanced core learning platform serving 3,000+ students across 3 campuses
-          - Developed agentic AI-based evaluation pipelines for interviews and OCR projects
-          - Conducted workshops on Linux From Scratch, Machine Learning, and LLMs
-          - Mentored 60+ students for GSoC, SIH, and open-source contributions
-          - Co-founded on-campus Cybersecurity and AI clubs
-
       - company: Cipher School
         position: DSA Instructor
         location: New Delhi, India
-        start_date: 2024-07
-        end_date: 2025-05
+        start_date: "2024-07"
+        end_date: "2025-05"
         highlights:
           - Mentored specialized placement batch of 60+ final-year engineering students from LPU
           - Delivered intensive instruction in DSA, MySQL, and System Design
@@ -85,7 +78,8 @@ cv:
           - Nirwal, Dev
           - Kumar, S.
         publisher: ICMLDE 2025
-        releaseDate: 2025-01-01
+        releaseDate: "2025-01-01"
+        url: https://doi.org/10.1016/j.procs.2026.06.217
         summary: Hypergraph-guided framework for feature relevance in multi-label learning with missing labels.
 
       - title: Improved Hypergraph Laplacian Based Semi-Supervised Support Vector Machine
@@ -93,8 +87,8 @@ cv:
           - Rastogi, Reshma
           - Nirwal, Dev
         publisher: ICPR 2024
-        releaseDate: 2024-12-01
-        url: https://link.springer.com/book/10.1007/978-3-031-78383-8
+        releaseDate: "2024-12-01"
+        url: https://doi.org/10.1007/978-3-031-78192-6_16
         summary: Novel semi-supervised SVM using hypergraph Laplacian regularization.
 
       - title: Hypergraph Regularized Semi-supervised Least Squares Twin Support Vector Machine
@@ -102,8 +96,8 @@ cv:
           - Rastogi, Reshma
           - Nirwal, Dev
         publisher: ICPR 2024
-        releaseDate: 2024-12-01
-        url: https://link.springer.com/chapter/10.1007/978-3-031-78383-8_15
+        releaseDate: "2024-12-01"
+        url: https://doi.org/10.1007/978-3-031-78383-8_15
         summary: Hypergraph-regularized semi-supervised least squares twin SVM for multilabel classification.
 
       - title: HyperGraph Based Imbalance Multi-label Classification with Label Specific Features
@@ -111,60 +105,53 @@ cv:
           - Rastogi, Reshma
           - Nirwal, Dev
         publisher: CODS-COMAD 2024
-        releaseDate: 2024-01-01
+        releaseDate: "2024-01-01"
+        url: https://doi.org/10.1145/3703323.3703343
         summary: Hypergraph approach for imbalanced multi-label classification with label-specific features.
 
     Projects:
-      - name: Hypergraph-driven Semi-Supervised Learning
-        summary: >
-          Novel hypergraph-based ML algorithms for semi-supervised and multi-label classification.
-          Outperforms traditional graph-based methods on UCI ML Repository, MNIST Fashion, and NLP datasets.
+      - name: aicli
+        summary: Open-source terminal coding agent in Go with y/n approvals, undo checkpoints and OpenAI-compatible, Anthropic and Ollama providers.
         highlights:
-          - Developed 2 novel hypergraph-based classification algorithms
-          - Published at ICPR 2024 and CODS-COMAD 2024
-          - High-performance retrieval pipelines using FAISS vector storage
-        start_date: 2022-07
-        end_date: 2024-06
+          - Tool-calling agent loop with SEARCH/REPLACE edits, context compaction and git-aware undo and commit
+          - 45 tests, a 3-OS GitHub Actions matrix, golangci-lint and GoReleaser
+        url: https://github.com/jus-a-dev/aicli
 
-      - name: SimpleRAG
-        summary: >
-          RAG-based web application using Django and LangChain for interactive PDF querying
-          via Google Gemini AI with FAISS vector storage and recursive text chunking.
+      - name: Pokémon TCG AI Battle agents
+        summary: Four generations of Kaggle game-playing agents, from a heuristic engine to a distilled transformer and a sparse mixture-of-experts.
         highlights:
-          - LangChain + Gemini AI + FAISS vector retrieval
-          - Recursive chunking for contextually accurate responses
-        start_date: 2024-01
+          - 21-deck gauntlet with Wilson CIs, bootstrap and SPRT promotion gates
+          - FastAPI and React dashboard to launch, freeze and resume training runs
 
-      - name: Paper2Code
-        summary: Automating code generation from scientific ML papers using LLMs.
-        start_date: 2025-01
+      - name: GPU-Cloud
+        summary: Self-hosted platform that provisions fractional-GPU JupyterLab on Kubernetes (TypeScript, Fastify, HAMi).
+        url: https://github.com/jus-a-dev/GPU-Cloud
 
-      - name: MBR Lab — Bioinformatics Toolbox
-        summary: >
-          Web-based bioinformatics toolbox for protein sequence analysis supporting
-          FASTA and BLAST formats, built with BioPython, Matplotlib, and Django.
+      - name: RAG retrieval and re-ranking explorer
+        summary: Django and React app comparing sentence-transformer retrieval with Groq Llama-3.1-8B re-ranking.
+        url: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
+
+      - name: Simple RAG
+        summary: Django and LangChain app for question answering over PDFs with FAISS and Gemini or OpenAI, deployed on Kubernetes.
+        url: https://github.com/jus-a-dev/Simple_RAG
+
+      - name: Hypergraph semi-supervised learning
+        summary: M.Sc. research on hypergraph-regularized SVMs for semi-supervised and multi-label classification.
         highlights:
-          - Amino acid classifier and hydropathy plot generation
-          - FASTA and BLAST format support
-        start_date: 2023-06
-
-      - name: SQL Chess
-        summary: Play chess and learn SQL simultaneously — an interactive web game combining board mechanics with SQL query challenges.
-        url: https://jus-a-dev.github.io/SQL_Chess
-
-      - name: Reddit Scraper (LLM Training Data)
-        summary: Python scraper with rotating proxy support for efficiently collecting Reddit data for LLM training and fine-tuning.
+          - Two new algorithms (IHLSVM, HMLLSTSVM) published at ICPR 2024
+        start_date: "2022-07"
+        end_date: "2024-06"
 
     Skills:
       - name: ML & Research
         level: Expert
         icon: fa-solid fa-brain
-        keywords: "Scikit-learn, PyTorch, NLTK, Hypergraph Learning, SVMs, Multi-label Classification, Semi-Supervised Learning, FAISS"
+        keywords: "PyTorch, scikit-learn, PPO, Transformers, Hypergraph Learning, SVMs, Multi-label Classification, Semi-Supervised Learning"
 
       - name: AI & LLM Engineering
         level: Advanced
         icon: fa-solid fa-robot
-        keywords: "LangChain, RAG, Gemini AI, FAISS, Vector Databases, Agentic AI Pipelines, Ollama, OpenWebUI"
+        keywords: "LangChain, RAG, FAISS, Tool-calling Agents, LLM Evaluation, Gemini, Groq, Ollama"
 
       - name: Programming Languages
         level: Advanced
@@ -174,7 +161,7 @@ cv:
       - name: Tools & Infrastructure
         level: Advanced
         icon: fa-solid fa-wrench
-        keywords: "Git, Docker, Kubernetes, LaTeX, PostgreSQL, MySQL, SQLite, Django, Flask"
+        keywords: "Docker, Kubernetes, GitHub Actions, FastAPI, Django, TypeScript, PostgreSQL, Git, LaTeX"
 
     Languages:
       - name: English
@@ -183,27 +170,27 @@ cv:
         summary: "Native speaker"
 
     Awards:
-      - title: Merit-Based Master's Scholarship (Fully Funded)
-        date: 2022-07-01
-        awarder: South Asian University
+      - name: Merit-Based Master's Scholarship (Fully Funded)
+        date: "2022-07"
+        location: South Asian University
         summary: Awarded a fully funded merit-based scholarship for the MSc Computer Science programme.
 
-      - title: Annual Day Award
-        date: 2021-09-01
-        awarder: Deshbandhu College, University of Delhi
+      - name: Annual Day Award
+        date: "2021-09"
+        location: Deshbandhu College, University of Delhi
         summary: Recognized at the college's Annual Day 2021 for academic excellence.
 
     Volunteer:
       - company: South Asian University
         position: Student Admission Volunteer
         location: New Delhi, India
-        start_date: 2024-03-01
-        end_date: 2024-05-01
+        start_date: "2024-03-01"
+        end_date: "2024-05-01"
         summary: Assisted 200+ prospective students with university admissions, course details, and onboarding.
 
       - company: South Asian University
         position: Sport Committee Head (Elected)
         location: New Delhi, India
-        start_date: 2022-09-01
-        end_date: 2023-07-01
+        start_date: "2022-09-01"
+        end_date: "2023-07-01"
         summary: Organized sports fests and inter-university tournaments impacting over 1,000 students.
