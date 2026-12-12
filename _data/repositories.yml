@@ -1,13 +1,13 @@
 github_users:
-  - devn913
+  - jus-a-dev
 
 repo_description_lines_max: 2
 
 github_repos:
-  - devn913/LeetCode
-  - devn913/Paper2Code
-  - devn913/rag-docqa-endee
-  - devn913/SQL_Chess
-  - devn913/music-reactive-matrix
-  - devn913/aicli
-  - devn913/jupyter-gpu-image
+  - jus-a-dev/LeetCode
+  - jus-a-dev/Paper2Code
+  - jus-a-dev/rag-docqa-endee
+  - jus-a-dev/SQL_Chess
+  - jus-a-dev/music-reactive-matrix
+  - jus-a-dev/aicli
+  - jus-a-dev/jupyter-gpu-image

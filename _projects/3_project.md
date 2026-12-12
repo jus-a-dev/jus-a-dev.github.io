@@ -5,7 +5,7 @@ description: Automating code generation from scientific ML papers using LLMs
 img: assets/img/7.jpg
 importance: 4
 category: ai
-github: devn913/Paper2Code
+github: jus-a-dev/Paper2Code
 ---
 
 **Paper2Code** automates the process of converting machine learning research papers into runnable code — bridging the gap between theory and reproducibility.

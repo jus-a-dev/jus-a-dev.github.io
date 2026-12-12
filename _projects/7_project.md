@@ -5,7 +5,7 @@ description: Python scraper with rotating proxy support for collecting Reddit da
 img: assets/img/4.jpg
 importance: 7
 category: ai
-github: devn913/reddit-scraper
+github: jus-a-dev/reddit-scraper
 ---
 
 A Python scraper leveraging the `requests` library with **private rotating proxy** support, designed to efficiently collect Reddit data for training or fine-tuning large language models.

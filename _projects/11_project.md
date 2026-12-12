@@ -5,7 +5,7 @@ description: Pre-configured Docker image for GPU-accelerated deep learning with 
 img: assets/img/8.jpg
 importance: 9
 category: ai
-github: devn913/jupyter-gpu-image
+github: jus-a-dev/jupyter-gpu-image
 ---
 
 A **ready-to-use Docker image** for GPU-accelerated deep learning and data science, featuring JupyterLab with CUDA support — eliminating environment setup friction for ML experiments.
@@ -21,7 +21,7 @@ A **ready-to-use Docker image** for GPU-accelerated deep learning and data scien
 ## Usage
 
 ```bash
-docker run --gpus all -p 8888:8888 devn913/jupyter-gpu-image
+docker run --gpus all -p 8888:8888 ghcr.io/jus-a-dev/jupyter-gpu:latest
 ```
 
 ## Tech Stack

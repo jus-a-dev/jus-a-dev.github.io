@@ -5,7 +5,7 @@ description: Open-source collection of 500+ LeetCode solutions in Java — 76 st
 img: assets/img/5.jpg
 importance: 3
 category: open-source
-github: devn913/LeetCode
+github: jus-a-dev/LeetCode
 ---
 
 An open-source repository of **500+ LeetCode problems solved in Java**, covering all major DSA topics used in coding interviews. One of my most starred repositories with **76 GitHub stars** and **19 forks**.

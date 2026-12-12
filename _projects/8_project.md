@@ -5,7 +5,7 @@ description: A CLI tool built in Go for AI interactions
 img: assets/img/6.jpg
 importance: 8
 category: ai
-github: devn913/aicli
+github: jus-a-dev/aicli
 ---
 
 A lightweight **command-line interface** for AI interactions, built in Go for speed and portability.

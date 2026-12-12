@@ -5,7 +5,7 @@ description: RAG-based web app for interactive PDF querying using LangChain, Gem
 img: assets/img/11.jpg
 importance: 2
 category: ai
-github: devn913/rag-docqa-endee
+github: jus-a-dev/rag-docqa-endee
 ---
 
 A production-ready **Retrieval-Augmented Generation (RAG)** web application that enables users to interactively query PDF documents using natural language — powered by Google Gemini AI.

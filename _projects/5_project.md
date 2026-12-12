@@ -5,8 +5,8 @@ description: Learn SQL by playing chess — interactive browser game combining c
 img: assets/img/1.jpg
 importance: 5
 category: fun
-github: devn913/SQL_Chess
-website: https://devn913.github.io/SQL_Chess
+github: jus-a-dev/SQL_Chess
+website: https://jus-a-dev.github.io/SQL_Chess
 ---
 
 **SQL Chess** is an interactive browser game that teaches SQL through chess — game events trigger SQL challenges the player must solve to continue.

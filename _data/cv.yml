@@ -12,7 +12,7 @@ cv:
 
   social_networks:
     - network: GitHub
-      username: devn913
+      username: jus-a-dev
     - network: LinkedIn
       username: devn007
     - network: Google Scholar
@@ -150,7 +150,7 @@ cv:
 
       - name: SQL Chess
         summary: Play chess and learn SQL simultaneously — an interactive web game combining board mechanics with SQL query challenges.
-        url: https://devn913.github.io/SQL_Chess
+        url: https://jus-a-dev.github.io/SQL_Chess
 
       - name: Reddit Scraper (LLM Training Data)
         summary: Python scraper with rotating proxy support for efficiently collecting Reddit data for LLM training and fine-tuning.
