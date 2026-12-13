@@ -20,7 +20,7 @@ Agents for Kaggle's **Pokémon TCG AI Battle Challenge**, built over four genera
 
 - A **21-deck gauntlet** with Wilson confidence intervals, bootstrap promotion gates and SPRT head-to-head tests, plus a small C `LD_PRELOAD` shim that seeds the closed-source engine's RNG so comparisons are paired.
 - A **FastAPI + React/TypeScript dashboard** (65 API routes, SQLite job registry) to launch, freeze and resume training runs, stream metrics and GPU telemetry, and replay games.
-- Traced a silent harness bug from ladder replays, where agents were falling back to default moves. The fix moved the transformer agent's ladder score from 11 to 480+, against 332 for the heuristic.
+- Traced a silent harness bug from ladder replays, where agents were falling back to default moves. The fix moved the transformer agent's ladder score from 11 to 731, against 332 for the heuristic.
 
 ## Stack
 
