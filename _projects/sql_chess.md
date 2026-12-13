@@ -1,7 +1,7 @@
 ---
 layout: page
-title: SQL Chess
-description: Play chess and learn SQL through in-game challenges
+title: "SQL Chess"
+description: "Play chess and learn SQL through in-game challenges"
 img: assets/img/1.jpg
 importance: 1
 category: fun

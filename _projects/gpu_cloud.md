@@ -1,7 +1,7 @@
 ---
 layout: page
-title: GPU-Cloud: self-hosted GPU notebooks
-description: A mini-AWS that provisions fractional-GPU JupyterLab on Kubernetes
+title: "GPU-Cloud: self-hosted GPU notebooks"
+description: "A mini-AWS that provisions fractional-GPU JupyterLab on Kubernetes"
 img: assets/img/8.jpg
 importance: 3
 category: infra

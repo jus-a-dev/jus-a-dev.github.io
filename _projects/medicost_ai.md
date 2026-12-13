@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Medicost AI: insurance cost and patient risk
-description: Regression and classification on the Kaggle medical-insurance dataset
+title: "Medicost AI: insurance cost and patient risk"
+description: "Regression and classification on the Kaggle medical-insurance dataset"
 img: assets/img/1.jpg
 importance: 11
 category: ml

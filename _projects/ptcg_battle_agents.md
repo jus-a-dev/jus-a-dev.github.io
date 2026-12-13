@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Pokémon TCG AI Battle agents
-description: Four generations of game-playing agents for a Kaggle challenge, from heuristics to a sparse MoE
+title: "Pokémon TCG AI Battle agents"
+description: "Four generations of game-playing agents for a Kaggle challenge, from heuristics to a sparse MoE"
 img: assets/img/7.jpg
 importance: 2
 category: ml

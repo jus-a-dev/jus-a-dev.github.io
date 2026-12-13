@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Hypergraph semi-supervised learning
-description: M.Sc. research: hypergraph-regularized SVMs for semi-supervised and multi-label learning
+title: "Hypergraph semi-supervised learning"
+description: "M.Sc. research: hypergraph-regularized SVMs for semi-supervised and multi-label learning"
 img: assets/img/12.jpg
 importance: 1
 category: research

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Simple RAG: chat with PDFs
-description: PDF question answering with Gemini or OpenAI, deployed on Kubernetes
+title: "Simple RAG: chat with PDFs"
+description: "PDF question answering with Gemini or OpenAI, deployed on Kubernetes"
 img: assets/img/2.jpg
 importance: 5
 category: ai

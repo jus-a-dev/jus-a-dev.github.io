@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Jupyter GPU images
-description: GPU JupyterLab and kernel images for Blackwell GPUs, published to GHCR
+title: "Jupyter GPU images"
+description: "GPU JupyterLab and kernel images for Blackwell GPUs, published to GHCR"
 img: assets/img/9.jpg
 importance: 8
 category: infra

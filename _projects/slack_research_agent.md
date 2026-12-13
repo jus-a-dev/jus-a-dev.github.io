@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Slack research agent
-description: A tool-calling agent that answers Slack questions with cited web sources
+title: "Slack research agent"
+description: "A tool-calling agent that answers Slack questions with cited web sources"
 img: assets/img/4.jpg
 importance: 6
 category: ai

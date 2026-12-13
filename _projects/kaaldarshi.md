@@ -1,7 +1,7 @@
 ---
 layout: page
-title: KaalDarshi: ESP32 desk clock
-description: A desk clock with temperature and humidity on two LED matrices
+title: "KaalDarshi: ESP32 desk clock"
+description: "A desk clock with temperature and humidity on two LED matrices"
 img: assets/img/6.jpg
 importance: 3
 category: fun

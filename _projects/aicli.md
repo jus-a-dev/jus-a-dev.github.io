@@ -1,7 +1,7 @@
 ---
 layout: page
-title: aicli: terminal AI coding agent
-description: An open-source coding agent in Go with approvals, undo and three LLM providers
+title: "aicli: terminal AI coding agent"
+description: "An open-source coding agent in Go with approvals, undo and three LLM providers"
 img: assets/img/6.jpg
 importance: 1
 category: ai

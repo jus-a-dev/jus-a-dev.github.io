@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Claude Code skill: Kaggle competition setup
-description: An agent skill that sets up a private Kaggle competition end to end
+title: "Claude Code skill: Kaggle competition setup"
+description: "An agent skill that sets up a private Kaggle competition end to end"
 img: assets/img/3.jpg
 importance: 7
 category: ai

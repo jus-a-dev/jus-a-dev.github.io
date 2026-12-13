@@ -1,7 +1,7 @@
 ---
 layout: page
-title: LLM inference optimization hackathon
-description: An event spec and website for a throughput-under-latency-SLA hackathon
+title: "LLM inference optimization hackathon"
+description: "An event spec and website for a throughput-under-latency-SLA hackathon"
 img: assets/img/10.jpg
 importance: 9
 category: infra

@@ -1,7 +1,7 @@
 ---
 layout: page
-title: GPT-style LLM in pure PyTorch
-description: An 11M-parameter decoder trained on a free Colab T4, with ONNX export
+title: "GPT-style LLM in pure PyTorch"
+description: "An 11M-parameter decoder trained on a free Colab T4, with ONNX export"
 img: assets/img/12.jpg
 importance: 10
 category: ml

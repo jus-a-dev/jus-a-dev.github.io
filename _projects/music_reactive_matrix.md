@@ -1,7 +1,7 @@
 ---
 layout: page
-title: Music-reactive LED matrix
-description: Real-time audio spectrum on an ESP32 and an 8x8 LED matrix
+title: "Music-reactive LED matrix"
+description: "Real-time audio spectrum on an ESP32 and an 8x8 LED matrix"
 img: assets/img/9.jpg
 importance: 2
 category: fun
