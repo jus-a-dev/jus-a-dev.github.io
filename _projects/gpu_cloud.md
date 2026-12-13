@@ -5,7 +5,7 @@ description: "A mini-AWS that provisions fractional-GPU JupyterLab on Kubernetes
 img: assets/img/8.jpg
 importance: 3
 category: infra
-github: jus-a-dev/GPU-Cloud
+github: https://github.com/jus-a-dev/GPU-Cloud
 ---
 
 A self-hosted platform that turns a config (GPUs, GPU memory, core %, CPU, RAM, disk) into a **JupyterLab on a fractional GPU**.

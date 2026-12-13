@@ -5,7 +5,7 @@ description: "M.Sc. research: hypergraph-regularized SVMs for semi-supervised an
 img: assets/img/12.jpg
 importance: 1
 category: research
-github: jus-a-dev/master-thesis
+github: https://github.com/jus-a-dev/master-thesis
 related_publications: true
 ---
 

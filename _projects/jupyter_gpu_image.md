@@ -5,7 +5,7 @@ description: "GPU JupyterLab and kernel images for Blackwell GPUs, published to 
 img: assets/img/9.jpg
 importance: 8
 category: infra
-github: jus-a-dev/jupyter-gpu-image
+github: https://github.com/jus-a-dev/jupyter-gpu-image
 ---
 
 Docker images for GPU JupyterLab and Jupyter Enterprise Gateway kernels with a PyTorch, TensorFlow, OpenCV and scikit-learn stack.

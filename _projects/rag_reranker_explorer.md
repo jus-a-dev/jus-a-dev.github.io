@@ -5,7 +5,7 @@ description: "Compare embedding retrieval with LLM re-ranking, with the results 
 img: assets/img/11.jpg
 importance: 4
 category: ai
-github: jus-a-dev/rag-retrieval-reranker-explorer
+github: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
 ---
 
 A full-stack app that compares **sentence-transformer cosine retrieval** with **LLM re-ranking** (Groq, Llama 3.1 8B) and shows the embeddings in 2D through an SVD/PCA projection.

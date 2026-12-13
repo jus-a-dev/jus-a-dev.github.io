@@ -5,7 +5,7 @@ description: "An open-source coding agent in Go with approvals, undo and three L
 img: assets/img/6.jpg
 importance: 1
 category: ai
-github: jus-a-dev/aicli
+github: https://github.com/jus-a-dev/aicli
 ---
 
 A terminal coding assistant in the spirit of Aider and Claude Code, written in **Go** with a [Bubble Tea](https://github.com/charmbracelet/bubbletea) TUI.

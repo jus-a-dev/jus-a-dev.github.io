@@ -5,7 +5,7 @@ description: "PDF question answering with Gemini or OpenAI, deployed on Kubernet
 img: assets/img/2.jpg
 importance: 5
 category: ai
-github: jus-a-dev/Simple_RAG
+github: https://github.com/jus-a-dev/Simple_RAG
 ---
 
 A Django web app for asking questions about PDFs.

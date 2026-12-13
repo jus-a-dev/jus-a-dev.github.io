@@ -5,7 +5,7 @@ description: "An 11M-parameter decoder trained on a free Colab T4, with ONNX exp
 img: assets/img/12.jpg
 importance: 10
 category: ml
-github: jus-a-dev/Tiny_Shakespeare_LLM_from_scratch
+github: https://github.com/jus-a-dev/Tiny_Shakespeare_LLM_from_scratch
 ---
 
 An adaptation of an open tutorial ([FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch)) into a self-contained notebook for the Colab free tier.

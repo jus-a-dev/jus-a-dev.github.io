@@ -5,7 +5,7 @@ description: "An agent skill that sets up a private Kaggle competition end to en
 img: assets/img/3.jpg
 importance: 7
 category: ai
-github: jus-a-dev/kaggle-competition-create-skill
+github: https://github.com/jus-a-dev/kaggle-competition-create-skill
 ---
 
 A **Claude Code skill** that creates and configures a private Kaggle Community Prediction competition.
