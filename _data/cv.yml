@@ -2,6 +2,7 @@ cv:
   name: Dev Nirwal
   email: devnirwal16@gmail.com
   location: Sonipat, India
+  website: https://jus-a-dev.github.io
 
   social_networks:
     - network: GitHub
@@ -13,7 +14,7 @@ cv:
 
   sections:
     Summary:
-      - bullet: "AI Engineer with 1.5+ years at Newton School of Technology building production LLM systems: RAG over **10K+ documents**, LLM evaluators used by **3,000+ students**, and self-hosted vLLM serving for **150+ users** on a Kubernetes GPU cluster. Works in Python, TypeScript and Go. M.Sc. in Computer Science with **4 peer-reviewed ML papers** (ICPR, CODS-COMAD)."
+      - bullet: "AI Engineer with 1.5+ years at Newton School of Technology building production LLM systems: RAG over **10K+ documents**, LLM evaluators that automated **86+ days** of manual review on a **3,000+ student** platform, and self-hosted vLLM serving for **150+ users** on a 12-node Kubernetes GPU cluster. Python, TypeScript and Go; M.Sc. in Computer Science with **4 peer-reviewed ML papers**."
 
     Experience:
       - company: Newton School of Technology
@@ -23,31 +24,30 @@ cv:
         end_date: present
         summary: Build and run the LLM evaluation, RAG and GPU infrastructure behind the learning platform.
         highlights:
-          - "Served open LLMs to **150+ users** with vLLM and Ollama; tuned continuous batching and the prefill–decode split to cut time-to-first-token by up to **3×**"
-          - "Architected a multi-node Kubernetes GPU cluster (RTX PRO 4000 Blackwell, HAMi vGPU slicing) and built GPU-Cloud, a self-hosted platform that provisions fractional-GPU JupyterLab environments on demand"
+          - "Served open-weight LLMs to **150+ users** with vLLM and Ollama; tuned continuous batching and prefill–decode disaggregation to cut time-to-first-token by up to **3×** and time-per-output-token by about **30%**"
+          - "Architected a **12-node** Kubernetes GPU cluster (4× RTX PRO 4000 Blackwell) with HAMi vGPU slicing, and built GPU-Cloud on it (see Projects)"
           - "Built a RAG pipeline over **10K+ documents** with parent–child chunking, hybrid BM25 + dense retrieval (RRF) and cross-encoder reranking"
-          - "Built LLM evaluators for resume screening, project grading and hackathon judging on a platform serving **3,000+ students**, automating **86+ days** of manual review"
-          - "Built agentic AI evaluation pipelines for student mock interviews and OCR projects"
-          - "Set up CI/CD with GitHub Actions, Docker Buildx, Trivy scan gates and Kustomize deploys, cutting deployment effort by about **90 percent**"
+          - "Built LLM evaluators for resume screening, project grading, hackathon judging and mock interviews on a platform serving **3,000+ students**, automating **86+ days** of manual review"
+          - "Set up CI/CD with GitHub Actions, Docker Buildx, Trivy scan gates and Kustomize deploys, cutting deployment effort by about **90%**"
           - "Secured cluster access with Cloudflare Tunnel, Traefik forwardAuth, GitHub OAuth and least-privilege Rancher RBAC"
           - "Shipped **200+ GPU-backed ML/DL/LLM coding assessments** (BERT fine-tuning, LoRA, RAG, guardrails, vision) and fixed CUDA support for Blackwell GPUs by rebuilding the Jupyter kernel images on PyTorch cu128"
 
     Projects:
       - name: "aicli: terminal AI coding agent"
-        summary: Open-source coding agent in Go (~3.7K LOC) that runs on OpenAI-compatible, Anthropic and Ollama APIs without vendor SDKs.
+        summary: Open-source coding agent in Go (~3.7K LOC) with raw HTTP/SSE clients for OpenAI-compatible, Anthropic and Ollama APIs.
         highlights:
-          - Built a tool-calling agent loop with a y/n approval prompt before edits and shell commands, undo checkpoints and context compaction
-          - Added an exact-match SEARCH/REPLACE edit tool and git-aware undo, commit and model-switch commands
-          - "Covered it with **45 tests** (scripted-provider agent and TUI tests) and a 3-OS GitHub Actions matrix with golangci-lint and GoReleaser"
+          - Built a tool-calling agent loop with a y/n approval prompt before edits and shell commands, and context compaction
+          - Added an exact-match SEARCH/REPLACE edit tool, checkpoint-based /undo, /commit of agent-changed files only, and runtime /model switching
+          - "Wrote **45 tests** (scripted-provider agent and TUI tests), run with the race detector in GitHub Actions alongside golangci-lint and GoReleaser"
         url: https://github.com/jus-a-dev/aicli
 
       - name: Pokémon TCG AI Battle agents (Kaggle)
-        summary: Four generations of game-playing agents, from a heuristic engine to a PPO self-play MLP, a distilled transformer and a sparse mixture-of-experts.
+        summary: Three trained agent generations (heuristic, PPO self-play MLP, distilled transformer) plus a sparse mixture-of-experts design.
         highlights:
-          - "Diagnosed a silent harness bug from ladder replays; the fix raised the transformer agent's ladder score from **11 to 731** (heuristic agent: 332)"
+          - "Diagnosed a silent harness bug from ladder replays; the fix raised the transformer agent's Kaggle ladder score from **11 to 731** (heuristic agent: 332)"
           - "Distilled the PPO policy into a **3.3M-parameter transformer** (KL + DAgger, 0.96 teacher agreement) with NumPy inference under 20 ms per move"
           - Built promotion gates on a 19-deck gauntlet with Wilson confidence intervals, bootstrap tests and SPRT
-          - Built a FastAPI and React dashboard to launch, freeze and resume training runs, backed by 184 pytest tests
+          - Built a FastAPI and React dashboard to launch, freeze and resume training runs; 184 pytest tests cover the four agent packages
 
       - name: GPU-Cloud
         summary: Self-hosted platform that provisions fractional-GPU JupyterLab environments on Kubernetes (TypeScript, Fastify, HAMi).
@@ -56,79 +56,71 @@ cv:
           - Added a daily CronJob that reclaims GPU slices from crashed or never-used notebooks while keeping user data
         url: https://github.com/jus-a-dev/GPU-Cloud
 
-      - name: RAG retrieval and re-ranking explorer
-        summary: Django and React app comparing sentence-transformer retrieval with Groq Llama-3.1-8B re-ranking, with 11 offline tests.
+      - name: RAG retriever and LLM reranker explorer
+        summary: Django and React app comparing sentence-transformer retrieval with Groq Llama-3.1-8B reranking, with 11 offline tests.
         url: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
-
-      - name: Simple RAG
-        summary: Django and LangChain app for question answering over PDFs with FAISS and Gemini or OpenAI, deployed on Kubernetes through GitHub Actions.
-        url: https://github.com/jus-a-dev/Simple_RAG
 
     Skills:
       - name: AI & LLM Engineering
-        level: Advanced
         icon: fa-solid fa-robot
-        keywords: "LangChain, LangGraph, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
-        summary: "LangChain, LangGraph, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
+        keywords: "LangChain, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
+        summary: "LangChain, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
 
-      - name: ML & Research
-        level: Expert
+      - name: Machine Learning
         icon: fa-solid fa-brain
-        keywords: "PyTorch, scikit-learn, PPO, Transformers, Hypergraph Learning, SVMs, Multi-label Classification, Semi-Supervised Learning"
-        summary: "PyTorch, scikit-learn, PPO, Transformers, Hypergraph Learning, SVMs, Multi-label Classification, Semi-Supervised Learning"
+        keywords: "PyTorch, scikit-learn, PPO / self-play RL, transformers, knowledge distillation, mixture-of-experts, LoRA, semi-supervised and multi-label learning"
+        summary: "PyTorch, scikit-learn, PPO / self-play RL, transformers, knowledge distillation, mixture-of-experts, LoRA, semi-supervised and multi-label learning"
 
-      - name: Programming Languages
-        level: Advanced
+      - name: Languages
         icon: fa-solid fa-code
-        keywords: "Python, TypeScript, Go, C++, Java, SQL, MATLAB"
-        summary: "Python, TypeScript, Go, C++, Java, SQL, MATLAB"
+        keywords: "Python, TypeScript, Go, C++, Java, SQL"
+        summary: "Python, TypeScript, Go, C++, Java, SQL"
 
-      - name: Tools & Infrastructure
-        level: Advanced
+      - name: Infrastructure & Backend
         icon: fa-solid fa-wrench
-        keywords: "Docker, Kubernetes, HAMi, GitHub Actions, FastAPI, Django, Fastify, React, PostgreSQL, Git, LaTeX"
-        summary: "Docker, Kubernetes, HAMi, GitHub Actions, FastAPI, Django, Fastify, React, PostgreSQL, Git, LaTeX"
+        keywords: "Docker, Kubernetes, HAMi, GitHub Actions, FastAPI, Django, Fastify, React, PostgreSQL, Git"
+        summary: "Docker, Kubernetes, HAMi, GitHub Actions, FastAPI, Django, Fastify, React, PostgreSQL, Git"
 
     Publications:
       - title: Leveraging Hypergraph-Guided Feature Relevance in Multi-Label Learning with Missing Labels
         authors:
           - Reshma Rastogi
           - "**Dev Nirwal**"
-          - S. Kumar
-        publisher: ICMLDE 2025
-        journal: ICMLDE 2025
-        date: "2025-01"
-        releaseDate: "2025-01-01"
+          - Sanjay Kumar
+        publisher: ICMLDE 2025 (Procedia Computer Science)
+        journal: ICMLDE 2025 (Procedia Computer Science)
+        date: "2026"
+        releaseDate: "2026-01-01"
         url: https://doi.org/10.1016/j.procs.2026.06.217
 
       - title: Improved Hypergraph Laplacian Based Semi-Supervised Support Vector Machine
         authors:
           - Reshma Rastogi
           - "**Dev Nirwal**"
-        publisher: ICPR 2024
-        journal: ICPR 2024
+        publisher: ICPR 2024 (Springer LNCS)
+        journal: ICPR 2024 (Springer LNCS)
         date: "2024-12"
-        releaseDate: "2024-12-01"
+        releaseDate: "2024-12-04"
         url: https://doi.org/10.1007/978-3-031-78192-6_16
 
       - title: Hypergraph Regularized Semi-supervised Least Squares Twin Support Vector Machine
         authors:
           - Reshma Rastogi
           - "**Dev Nirwal**"
-        publisher: ICPR 2024
-        journal: ICPR 2024
+        publisher: ICPR 2024 (Springer LNCS)
+        journal: ICPR 2024 (Springer LNCS)
         date: "2024-12"
-        releaseDate: "2024-12-01"
+        releaseDate: "2024-12-02"
         url: https://doi.org/10.1007/978-3-031-78383-8_15
 
       - title: HyperGraph Based Imbalance Multi-label Classification with Label Specific Features
         authors:
           - Reshma Rastogi
           - "**Dev Nirwal**"
-        publisher: CODS-COMAD 2024
-        journal: CODS-COMAD 2024
-        date: "2024-01"
-        releaseDate: "2024-01-01"
+        publisher: CODS-COMAD 2024 (ACM)
+        journal: CODS-COMAD 2024 (ACM)
+        date: "2024-12"
+        releaseDate: "2024-12-18"
         url: https://doi.org/10.1145/3703323.3703343
 
     Education:
@@ -136,6 +128,7 @@ cv:
         location: New Delhi, India
         url: https://sau.ac.in
         area: Computer Science
+        degree: M.Sc.
         studyType: Master of Science
         start_date: "2022-07"
         end_date: "2024-06"
@@ -148,35 +141,19 @@ cv:
         location: New Delhi, India
         url: https://deshbandhucollege.ac.in
         area: Computer Science
+        degree: B.Sc.
         studyType: Bachelor of Science
         start_date: "2019-07"
         end_date: "2022-05"
         score: "9/10"
         highlights:
-          - "Annual Day 2021 Award for academic excellence"
+          - "GPA 9/10; Annual Day 2021 Award for academic excellence"
 
     Teaching & Mentoring:
-      - bullet: "**Newton School of Technology** (May 2025 – present): ran workshops on Linux From Scratch, machine learning and LLMs; mentored 60+ students for GSoC, SIH and open-source contributions; co-founded the campus cybersecurity and AI clubs."
-      - bullet: "**Faculty, Ajeenkya DY Patil University (ADYPU), Pune** (Jul 2025 – May 2026): taught Advanced Data Structures and Introduction to Generative AI (from regression to transformers and agentic AI with LangChain, LangGraph and n8n) to second-year engineering students; conducted an academic audit for the School of Design."
+      - bullet: "**Mentor, Newton School of Technology** (May 2025 – present): ran workshops on Linux From Scratch, machine learning and LLMs; mentored 60+ students for GSoC, SIH and open source; co-founded the campus cybersecurity and AI clubs."
+      - bullet: "**Faculty, Ajeenkya DY Patil University (ADYPU), Pune** (Jul 2025 – May 2026): taught Advanced Data Structures and Introduction to Generative AI (regression to transformers and agentic AI) to second-year engineering students."
       - bullet: "**DSA Instructor, Cipher School, New Delhi** (Jul 2024 – May 2025): trained a placement batch of 60+ final-year LPU engineering students in DSA, MySQL and system design."
 
-    Languages:
-      - name: English
-        summary: "Professional working proficiency"
-      - name: Hindi
-        summary: "Native speaker"
-
-    Volunteer:
-      - company: South Asian University
-        position: Student Admission Volunteer
-        location: New Delhi, India
-        start_date: "2024-03-01"
-        end_date: "2024-05-01"
-        summary: Assisted 200+ prospective students with university admissions, course details, and onboarding.
-
-      - company: South Asian University
-        position: Sport Committee Head (Elected)
-        location: New Delhi, India
-        start_date: "2022-09-01"
-        end_date: "2023-07-01"
-        summary: Organized sports fests and inter-university tournaments impacting over 1,000 students.
+    Leadership:
+      - bullet: "**Sports Committee Head (elected), South Asian University** (Sep 2022 – Jul 2023): organized sports fests and inter-university tournaments for 1,000+ students."
+      - bullet: "**Admissions Volunteer, South Asian University** (Mar 2024 – May 2024): helped 200+ prospective students with admissions and onboarding."
