@@ -151,7 +151,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: # put your disqus shortname
+disqus_shortname: jus-a-dev # only used by the demo comment post that the integration tests build
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
