@@ -5,7 +5,7 @@ description: "Play chess and learn SQL through in-game challenges"
 img: assets/img/1.jpg
 importance: 1
 category: fun
-github: jus-a-dev/SQL_Chess
+github: https://github.com/jus-a-dev/SQL_Chess
 website: https://jus-a-dev.github.io/SQL_Chess
 ---
 

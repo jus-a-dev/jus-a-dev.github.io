@@ -5,7 +5,7 @@ description: "A tool-calling agent that answers Slack questions with cited web s
 img: assets/img/4.jpg
 importance: 6
 category: ai
-github: jus-a-dev/slack-research-agent
+github: https://github.com/jus-a-dev/slack-research-agent
 ---
 
 A Slack assistant that answers DMs and @mentions in-thread.

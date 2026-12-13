@@ -5,7 +5,7 @@ description: "Regression and classification on the Kaggle medical-insurance data
 img: assets/img/1.jpg
 importance: 11
 category: ml
-github: jus-a-dev/Medicost_AI
+github: https://github.com/jus-a-dev/Medicost_AI
 ---
 
 A scikit-learn notebook that predicts insurance cost and classifies patient risk.

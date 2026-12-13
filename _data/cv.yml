@@ -139,9 +139,8 @@ cv:
         studyType: Master of Science
         start_date: "2022-07"
         end_date: "2024-06"
-        score: "8.03/9"
         highlights:
-          - "Rank 2 out of 22; fully funded merit-based scholarship"
+          - "GPA 8.03/9, Rank 2 out of 22; fully funded merit-based scholarship"
           - "Thesis research on hypergraph-regularized SVMs for semi-supervised and multi-label learning; two new algorithms (IHLSVM, HMLLSTSVM) published at ICPR 2024"
 
       - institution: Deshbandhu College, University of Delhi

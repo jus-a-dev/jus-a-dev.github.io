@@ -5,7 +5,7 @@ description: "An event spec and website for a throughput-under-latency-SLA hacka
 img: assets/img/10.jpg
 importance: 9
 category: infra
-github: jus-a-dev/llm-inference-optimization-hackathon
+github: https://github.com/jus-a-dev/llm-inference-optimization-hackathon
 ---
 
 The design of an internal hackathon on **LLM inference optimization** (vLLM, SGLang, TensorRT-LLM, quantization, KV caching, speculative decoding).
