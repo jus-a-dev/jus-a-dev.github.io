@@ -44,10 +44,14 @@ cv:
       - name: Pokémon TCG AI Battle agents (Kaggle)
         summary: Three trained agent generations (heuristic, PPO self-play MLP, distilled transformer) plus a sparse mixture-of-experts design.
         highlights:
-          - "Diagnosed a silent harness bug from ladder replays; the fix raised the transformer agent's Kaggle ladder score from **11 to 480+** (heuristic agent: 332)"
+          - "Diagnosed a silent harness bug from ladder replays; the fix raised the transformer agent's Kaggle ladder score from **11 to 731** (heuristic agent: 332)"
           - "Distilled the PPO policy into a **3.3M-parameter transformer** (KL + DAgger, 0.96 teacher agreement) with NumPy inference under 20 ms per move"
           - Built promotion gates on a 19-deck gauntlet with Wilson confidence intervals, bootstrap tests and SPRT
           - Built a FastAPI and React dashboard to launch, freeze and resume training runs; 184 pytest tests cover the four agent packages
+
+      - name: n8n NVIDIA NIM chat model node
+        summary: n8n community node (TypeScript) that lets AI Agent chains use NVIDIA NIM models; 11 unit tests plus a Docker end-to-end test; published on npm with provenance.
+        url: https://github.com/jus-a-dev/n8n-nodes-nvidia-nim
 
       - name: GPU-Cloud
         summary: Self-hosted platform that provisions fractional-GPU JupyterLab environments on Kubernetes (TypeScript, Fastify, HAMi).
