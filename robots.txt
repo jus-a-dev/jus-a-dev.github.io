@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://devn913.github.io/sitemap.xml
+Sitemap: https://jus-a-dev.github.io/sitemap.xml
