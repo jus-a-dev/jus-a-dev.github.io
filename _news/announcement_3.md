@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined <a href="https://newtonschool.co">Newton School</a> as SDE + ML Instructor — building AI-powered educational platforms and agentic evaluation pipelines serving 3,000+ students.
+Joined <a href="https://newtonschool.co">Newton School</a> as a Data Scientist, building LLM evaluators and GPU infrastructure for a platform serving 3,000+ students.

@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: LLM agents, RAG, GPU infrastructure, ML and research.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [ai, ml, infra, research, open-source, fun]
 horizontal: false
 ---
 

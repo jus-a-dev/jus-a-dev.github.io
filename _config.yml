@@ -8,12 +8,12 @@ last_name: Nirwal
 contact_note: >
   Best reached via email at devnirwal16@gmail.com or LinkedIn.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  AI/ML Researcher & Engineer. MSc CS (Rank 2/22). 4 publications at ICPR 2024, CODS-COMAD 2024, ICMLDE 2025. Building intelligent systems from hypergraph learning to LLM pipelines.
+  AI Engineer building LLM agents, RAG systems and GPU infrastructure. M.Sc. CS (Rank 2/22), 4 papers on hypergraph learning.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: machine-learning, ai, research, hypergraph, nlp, llm, portfolio, computer-science, deep-learning
+keywords: ai-engineer, llm, rag, agents, machine-learning, kubernetes, gpu, hypergraph, portfolio
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
