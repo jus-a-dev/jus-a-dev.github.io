@@ -41,6 +41,22 @@ cv:
           - "Wrote **45 tests** (scripted-provider agent and TUI tests), run with the race detector in GitHub Actions alongside golangci-lint and GoReleaser"
         url: https://github.com/jus-a-dev/aicli
 
+      - name: "Samvadah: voice AI interviewer"
+        summary: Voice interview platform (FastAPI, LangGraph, Next.js) that adapts each question to the last answer and ends with an evidence-quoting scored report.
+        highlights:
+          - Built the interview as a **LangGraph** workflow checkpointed to Postgres after every step, so a crashed API process resumes without repeating questions
+          - Wrote plain-code guardrails that check every LLM planner decision (no repeats, harder only on evidence, per-topic time budgets) before the interviewer acts
+          - Streamed Deepgram speech-to-text and text-to-speech over WebSockets with silence detection and Groq Whisper fallback
+          - "Wrote **126 API tests** on a real Postgres database (crash recovery, provider outages) and Playwright browser tests with a fake microphone"
+        url: https://github.com/jus-a-dev/samvadah
+
+      - name: "Simple RAG: hybrid retrieval with reranking"
+        summary: Django RAG app over 20,958 SQuAD passages with dense + BM25 hybrid search in Qdrant and a cross-encoder reranker.
+        highlights:
+          - "Reached **Recall@5 95.4%** and MRR 0.890 on 500 held-out questions; R@1 rose from 57.8% (dense only) to **84.4%** with hybrid search and reranking"
+          - Profiled per-stage latency on a laptop CPU (435 ms p50 retrieval) and cut retrieval latency 28% by reranking 10 candidates instead of 20
+        url: https://github.com/jus-a-dev/Simple_RAG
+
       - name: Pokémon TCG AI Battle agents (Kaggle)
         summary: Three trained agent generations (heuristic, PPO self-play MLP, distilled transformer) plus a sparse mixture-of-experts design.
         highlights:
@@ -64,11 +80,14 @@ cv:
         summary: Django and React app comparing sentence-transformer retrieval with Groq Llama-3.1-8B reranking, with 11 offline tests.
         url: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
 
+    Open Source:
+      - bullet: "**LanceDB** (12K stars): fixed a bug where `update()` could overwrite rows its filter excluded, because filters lost their parentheses when converted to SQL; fix in Rust with Python and Rust tests ([PR #6843](https://github.com/lancedb/lancedb/pull/6843), merged Dec 2026)"
+
     Skills:
       - name: AI & LLM Engineering
         icon: fa-solid fa-robot
-        keywords: "LangChain, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
-        summary: "LangChain, RAG, FAISS, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
+        keywords: "LangChain, LangGraph, RAG, FAISS, Qdrant, hybrid search, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
+        summary: "LangChain, LangGraph, RAG, FAISS, Qdrant, hybrid search, rerankers, tool-calling agents, LLM evaluation, JSON-mode structured output, SSE streaming, vLLM, Ollama, OpenAI, Anthropic, Gemini, Groq"
 
       - name: Machine Learning
         icon: fa-solid fa-brain

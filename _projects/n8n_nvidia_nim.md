@@ -3,7 +3,7 @@ layout: page
 title: "n8n NVIDIA NIM chat model node"
 description: "An n8n community node that runs NVIDIA NIM models inside AI Agent and LLM chains, published on npm"
 img: assets/img/7.jpg
-importance: 2
+importance: 4
 category: ai
 github: https://github.com/jus-a-dev/n8n-nodes-nvidia-nim
 website: https://www.npmjs.com/package/n8n-nodes-nvidia-nim-chat-model
