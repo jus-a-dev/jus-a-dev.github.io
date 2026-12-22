@@ -415,6 +415,12 @@ ninja.data = [{
           section: "News",},{id: "news-open-sourced-the-agent-in-aicli-a-go-terminal-coding-agent-with-y-n-approvals-undo-checkpoints-and-openai-compatible-anthropic-and-ollama-providers",
           title: 'Open-sourced the agent in aicli: a Go terminal coding agent with y/n approvals,...',
           description: "",
+          section: "News",},{id: "news-released-samvadah-a-voice-ai-interviewer-on-a-langgraph-workflow-checkpointed-to-postgres-with-deepgram-speech-and-126-api-tests",
+          title: 'Released Samvadah: a voice AI interviewer on a LangGraph workflow checkpointed to Postgres,...',
+          description: "",
+          section: "News",},{id: "news-my-fix-to-lancedb-was-merged-pr-6843-update-could-overwrite-rows-its-filter-excluded-details",
+          title: 'My fix to LanceDB was merged (PR #6843): update() could overwrite rows its...',
+          description: "",
           section: "News",},{id: "projects-aicli-terminal-ai-coding-agent",
           title: 'aicli: terminal AI coding agent',
           description: "An open-source coding agent in Go with approvals, undo and three LLM providers",
@@ -445,6 +451,11 @@ ninja.data = [{
           description: "An agent skill that sets up a private Kaggle competition end to end",
           section: "Projects",handler: () => {
               window.location.href = "/projects/kaggle_competition_skill/";
+            },},{id: "projects-lancedb-filter-to-sql-fix",
+          title: 'LanceDB: filter-to-SQL fix',
+          description: "Merged fix to LanceDB (12K stars) so update() changes only the rows its filter selects",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/lancedb_fix/";
             },},{id: "projects-leetcode-solutions",
           title: 'LeetCode solutions',
           description: "560+ solved problems, mostly in Java, with 74 stars",
@@ -480,14 +491,19 @@ ninja.data = [{
           description: "Compare embedding retrieval with LLM re-ranking, with the results plotted in 2D",
           section: "Projects",handler: () => {
               window.location.href = "/projects/rag_reranker_explorer/";
+            },},{id: "projects-samvadah-voice-ai-interviewer",
+          title: 'Samvadah: voice AI interviewer',
+          description: "A voice interview platform on a LangGraph workflow that adapts each question to the last answer",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/samvadah/";
             },},{id: "projects-shorti-url-shortener",
           title: 'Shorti: URL shortener',
           description: "A Django and Tailwind URL shortener with base-62 IDs",
           section: "Projects",handler: () => {
               window.location.href = "/projects/shorti/";
-            },},{id: "projects-simple-rag-chat-with-pdfs",
-          title: 'Simple RAG: chat with PDFs',
-          description: "PDF question answering with Gemini or OpenAI, deployed on Kubernetes",
+            },},{id: "projects-simple-rag-hybrid-search-with-reranking",
+          title: 'Simple RAG: hybrid search with reranking',
+          description: "Hybrid dense + BM25 retrieval with a cross-encoder reranker on Qdrant: Recall@5 95.4% on 500 held-out questions",
           section: "Projects",handler: () => {
               window.location.href = "/projects/simple_rag/";
             },},{id: "projects-slack-research-agent",
