@@ -16,7 +16,7 @@ An [n8n](https://n8n.io/) community node that makes **NVIDIA NIM** models, hoste
 - **Tested three ways.** 11 offline unit tests, live API tests for chat, tool calling and streaming, and a Docker end-to-end run that installs the packed tarball into n8n 2.50.9 and checks that a chain and an AI Agent (using the Calculator tool) both answer through the node.
 - **Released the way n8n requires.** A tag-triggered **GitHub Actions** workflow publishes to npm with **provenance**. The package has no runtime dependencies and passes n8n's strict community-node lint.
 
-It was built with Claude Code and is a new release (0.1.0, December 2026).
+It is a new release (0.1.0, December 2026).
 
 ## Stack
 
