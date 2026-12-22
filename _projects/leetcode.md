@@ -3,7 +3,7 @@ layout: page
 title: "LeetCode solutions"
 description: "560+ solved problems, mostly in Java, with 74 stars"
 img: assets/img/5.jpg
-importance: 1
+importance: 2
 category: open-source
 github: https://github.com/jus-a-dev/LeetCode
 ---

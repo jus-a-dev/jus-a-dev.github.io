@@ -3,7 +3,7 @@ layout: page
 title: "RAG retrieval and re-ranking explorer"
 description: "Compare embedding retrieval with LLM re-ranking, with the results plotted in 2D"
 img: assets/img/11.jpg
-importance: 4
+importance: 5
 category: ai
 github: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
 ---

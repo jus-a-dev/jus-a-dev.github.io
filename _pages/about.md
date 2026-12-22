@@ -34,6 +34,10 @@ Outside work I build things end to end and publish the code:
 - [**aicli**](/projects/aicli/): an open-source terminal coding agent in Go. It talks to OpenAI-compatible, Anthropic and Ollama APIs with no vendor SDKs, asks for approval before edits and shell commands, and can undo what it wrote.
 - [**Pokémon TCG AI Battle agents**](/projects/ptcg_battle_agents/): four generations of game-playing agents for a Kaggle challenge, from a heuristic engine to a distilled transformer and a sparse mixture-of-experts, with statistical promotion gates.
 - [**GPU-Cloud**](/projects/gpu_cloud/): a "mini AWS" that gives users fractional-GPU JupyterLab on Kubernetes.
+- [**Samvadah**](/projects/samvadah/): a voice AI interviewer on a LangGraph workflow that saves its state to Postgres after every step, so an interview survives a crash.
+- [**Simple RAG**](/projects/simple_rag/): hybrid dense + BM25 retrieval with a cross-encoder reranker on Qdrant, measured stage by stage: Recall@5 95.4% on 500 held-out questions.
+
+I also contribute upstream: my [fix to LanceDB](/projects/lancedb_fix/) (12K stars), which stopped `update()` from overwriting rows its filter excluded, was merged in December 2026.
 
 Before this I did an **M.Sc. in Computer Science** at [South Asian University](https://sau.ac.in), New Delhi (**Rank 2 of 22**, fully funded merit scholarship). My research there, supervised by Dr. Reshma Rastogi, was on **hypergraph-based semi-supervised and multi-label learning**, and led to [4 peer-reviewed papers](/publications/) at ICPR 2024, CODS-COMAD 2024 and ICMLDE 2025. I also teach: DSA and ML at Newton School, and Generative AI and Advanced Data Structures as faculty at ADYPU.
 
