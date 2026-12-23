@@ -37,7 +37,7 @@ Outside work I build things end to end and publish the code:
 - [**Samvadah**](/projects/samvadah/): a voice AI interviewer on a LangGraph workflow that saves its state to Postgres after every step, so an interview survives a crash.
 - [**Simple RAG**](/projects/simple_rag/): hybrid dense + BM25 retrieval with a cross-encoder reranker on Qdrant, measured stage by stage: Recall@5 95.4% on 500 held-out questions.
 
-I also contribute upstream: my [fix to LanceDB](/projects/lancedb_fix/) (12K stars), which stopped `update()` from overwriting rows its filter excluded, was merged in December 2026.
+I also contribute upstream: [three merged PRs to LanceDB](/projects/lancedb_fix/) (12K stars), a fix that stopped `update()` from overwriting rows its filter excluded, then `is_null()`, `%`, unary minus and `abs()` for its Python filters.
 
 Before this I did an **M.Sc. in Computer Science** at [South Asian University](https://sau.ac.in), New Delhi (**Rank 2 of 22**, fully funded merit scholarship). My research there, supervised by Dr. Reshma Rastogi, was on **hypergraph-based semi-supervised and multi-label learning**, and led to [4 peer-reviewed papers](/publications/) at ICPR 2024, CODS-COMAD 2024 and ICMLDE 2025. I also teach: DSA and ML at Newton School, and Generative AI and Advanced Data Structures as faculty at ADYPU.
 
