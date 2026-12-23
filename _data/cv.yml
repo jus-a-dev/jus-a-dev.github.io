@@ -81,7 +81,7 @@ cv:
         url: https://github.com/jus-a-dev/rag-retrieval-reranker-explorer
 
     Open Source:
-      - bullet: "**LanceDB** (12K stars): fixed a bug where `update()` could overwrite rows its filter excluded, because filters lost their parentheses when converted to SQL; fix in Rust with Python and Rust tests ([PR #6843](https://github.com/lancedb/lancedb/pull/6843), merged Dec 2026)"
+      - bullet: "**LanceDB** (12K stars), 3 merged PRs: fixed a filter-to-SQL bug where `update()` could overwrite rows its filter excluded ([#6843](https://github.com/lancedb/lancedb/pull/6843)); added `is_null()` / `is_not_null()` ([#6860](https://github.com/lancedb/lancedb/pull/6860)) and `%`, unary minus and `abs()` ([#6980](https://github.com/lancedb/lancedb/pull/6980)) to the Python filter API, in Rust and Python with tests (Dec 2026)"
 
     Skills:
       - name: AI & LLM Engineering
